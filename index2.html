@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificación - Banco Pichincha</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+            padding: 40px 25px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: #002d57;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.4;
+            margin-bottom: 40px;
+        }
+
+        /* Contenedor de la ilustración circular */
+        .illustration-container {
+            position: relative;
+            width: 220px;
+            height: 220px;
+            margin-bottom: 60px;
+        }
+
+        .circle-border {
+            width: 100%;
+            height: 100%;
+            border: 4px solid #ffdd00;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background-color: #f9f9f9;
+        }
+
+        .avatar {
+            width: 80%;
+            height: auto;
+            margin-top: 20px;
+        }
+
+        .check-badge {
+            position: absolute;
+            bottom: 15px;
+            right: 5px;
+            background-color: #4caf50;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 4px solid #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        h2 {
+            color: #002d57;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .instruction-text {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.5;
+            margin-bottom: 30px;
+        }
+
+        /* Paginación (Puntos) */
+        .pagination {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 50px;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            background-color: #e2e6ef;
+            border-radius: 50%;
+        }
+
+        .dot.active {
+            background-color: #002d57;
+        }
+
+        /* Botón solicitado */
+        .btn-main {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            background-color: #ffdd00;
+            color: #002d57;
+            transition: background 0.2s;
+            margin-top: auto;
+        }
+
+        .btn-main:active {
+            background-color: #e6c700;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>¡Tómate una selfie!</h1>
+    <div class="subtitle">
+        Intenta que la foto sea idéntica a la de tu cédula.<br>
+        Sigue las recomendaciones:
+    </div>
+
+    <div class="illustration-container">
+        <div class="circle-border">
+            <svg class="avatar" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 50c11 0 20-9 20-20s-9-20-20-20-20 9-20 20 9 20 20 20zm0 10c-15 0-45 8-45 23v7h90v-7c0-15-30-23-45-23z" fill="#002d57"/>
+            </svg>
+        </div>
+        <div class="check-badge">✓</div>
+    </div>
+
+    <h2>Derecho y de pie</h2>
+    <div class="instruction-text">
+        Ponte de pie, coloca el celular recto y a la altura de tus ojos. Tu rostro debe estar dentro del círculo.
+    </div>
+
+    <div class="pagination">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot active"></div>
+    </div>
+
+    <a href="index3.html">
+  <button class="btn-main">¡Estoy listo! Tomar foto</button>
+</a>
+
+</div>
+
+</body>
+</html>
